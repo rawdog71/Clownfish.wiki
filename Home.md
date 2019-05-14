@@ -10,3 +10,5 @@ The CMS is based on an embedded Tomcat Server. The database is based on MySQL.
 ### Default settings:
 1. Embedded Tomcat port 9000 (can be modified in the ContainerInitializer)
 2. mySQL settings under resources application.properties
+
+[[Developers]]
