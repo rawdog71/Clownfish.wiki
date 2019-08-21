@@ -1,3 +1,5 @@
+# Clownfish Content Management System - Templates
+
 Templates are the basic of a site or even for cronjobs. They define the output for several kind of documents. It is up to you what you create (HTML, XML, JSON, Plaintext, PDF, etc.)
 
 Two engines can be used to program the template:
