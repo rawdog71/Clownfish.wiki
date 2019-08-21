@@ -34,14 +34,14 @@ Predefined variables
 * css - includes the linked stylesheet (site) into the template
 * js - includes the linked javascript (site) into the template
 
-Freemarker Example
+Freemarker example for including the linked stylesheet
 ```javascript
 <style>
    ${css}
 </style>
 ```
 
-Velocity Example
+Velocity example for including the linked javascript
 ```javascript
 <script>
    $js
