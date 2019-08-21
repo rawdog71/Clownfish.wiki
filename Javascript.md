@@ -1,4 +1,4 @@
-# Clownfish Content Management System - Javascripts
+# Clownfish - javascript
 
 Javascripts can be used to code client side scripts. They can be included in the template and are linked to a site.
 
