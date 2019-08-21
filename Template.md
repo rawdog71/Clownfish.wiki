@@ -5,10 +5,15 @@ Two engines can be used to program the template:
 2. Velocity
 
 Table **cf_template**
-* name (unique) - name of the template
-* content - source of the template
-* scriptlanguage - Freemarker/Velocity
-* checkoutby - refernce of the user that checked out the template
+
+| attribut      | description  |
+| ------------- | -------------|
+| **name** (unique)   | Name of the template|
+| **content**         | Source of the template|
+| **scriptlanguage ** | Freemarker/Velocity  |
+| **checkoutby**      | Refernce of the user that checked out the template |
+
+
 
 Steps to define a template:
 1. define name of the template
