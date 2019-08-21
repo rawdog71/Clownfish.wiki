@@ -26,6 +26,8 @@ Steps to define a template:
 8. check it in (Check in button)
 9. commit the changes - new version is generated (Commit button)
 
+When a template is commited to the system, a version is created in the table **cf_templateversion **(content is compressed)
+
 Predefined variables
 * css - includes the linked stylesheet (site) into the template
 * js - includes the linked javascript (site) into the template
