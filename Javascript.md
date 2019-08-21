@@ -8,7 +8,7 @@ Table **cf_javascript**
 | ------------- | -------------|
 | **name** (unique) | Name of the javascript  |
 | **content**       | Source of the javascript |
-| **checkoutby**    | Refernce of the user that checked out the javascript |
+| **checkoutby**    | Reference of the user that checked out the javascript |
 
 Steps to define a javascript:
 1. define name of the javascript
