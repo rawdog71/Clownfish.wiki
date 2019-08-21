@@ -2,7 +2,7 @@ Cascading Stylesheets (CSS) can be used to define the look of an HTML template.
 
 Table **cf_stylesheet**
 
-| attribut      | description  |
+| attribute     | description  |
 | ------------- | -------------|
 | **name** (unique) | Name of the stylesheet  |
 | **content**       | Source of the stylesheet |
