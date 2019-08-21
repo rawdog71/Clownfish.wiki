@@ -2,7 +2,7 @@ Jobs can be scheduled in the cronjob list.
 
 Table **cf_quartz**
 
-| attribut      | description  |
+| attribute     | description  |
 | ------------- | -------------|
 | name          | Name of job  |
 | schedule      | Crontab schedule string [Quartz cron trigger tutorial](http://www.quartz-scheduler.org/documentation/quartz-2.3.0/tutorials/crontrigger.html) |
