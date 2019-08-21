@@ -18,4 +18,4 @@ Steps to define a stylesheet:
 7. check it in (Check in button)
 8. commit the changes - new version is generated (Commit button)
 
-When a stylesheet is commited to the system, a version is created in the table **cf_stylesheetversion **(content is compressed)
+When a stylesheet is commited to the system, a version is created in the table **cf_stylesheetversion** (content is compressed)
