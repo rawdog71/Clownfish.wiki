@@ -8,7 +8,7 @@ The CMS is based on an embedded Tomcat Server. The database is based on MySQL.
 3. libsapjco3.so (Linux) in /usr/lib or libsapjco.dll (Windows) in Windows/system32
 
 ### Default settings:
-1. Embedded Tomcat port 9000 (can be modified in the ContainerInitializer)
+1. Embedded Tomcat port 9000 (can be specified as argument --server.port=xxxx)
 2. mySQL settings under resources application.properties
 
 GoTo [[Developers Guide]]
