@@ -16,3 +16,6 @@ Steps to define a job:
 2. create a site
 3. create a job 
 4. init Clownfish server
+
+When the Clownfish server starts, it iterates over the **cf_quartz** table and schedules all activated jobs with the defined rule.
+If a job is triggered the corresponding site is called to run the linked template.
