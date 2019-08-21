@@ -1,4 +1,4 @@
-# Clownfish class (data structure)
+# Clownfish - class (data structure)
 
 In the Clownfish [[backend]] you can define your [[datamodel]] by creating classes (do not mismatch with classes of OOP). For example you can model a datamodel called _User_. Go the **class** page and enter the name _User_ in the input field and click the **New** button. A new entry in the class list will appear. Select this entry and then you can define the fields for the new class.
 
