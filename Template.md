@@ -6,7 +6,7 @@ Two engines can be used to program the template:
 
 Table **cf_template**
 
-| attribut      | description  |
+| attribute     | description  |
 | ------------- | -------------|
 | **name** (unique)   | Name of the template|
 | **content**         | Source of the template|
