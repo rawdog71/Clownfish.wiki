@@ -1,4 +1,4 @@
-# Clownfish Content Management System - Cronjobs
+# Clownfish - cronjob
 
 Jobs can be scheduled in the cronjob list.
 
