@@ -8,7 +8,7 @@ Table **cf_stylesheet**
 | ------------- | -------------|
 | **name** (unique) | Name of the stylesheet  |
 | **content**       | Source of the stylesheet |
-| **checkoutby**    | Refernce of the user that checked out the stylesheet  |
+| **checkoutby**    | Reference of the user that checked out the stylesheet  |
 
 Steps to define a stylesheet:
 1. define name of the stylesheet
