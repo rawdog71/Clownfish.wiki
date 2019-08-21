@@ -1,3 +1,5 @@
+# Clownfish Content Management System - Stylesheets
+
 Cascading Stylesheets (CSS) can be used to define the look of an HTML template.
 
 Table **cf_stylesheet**
