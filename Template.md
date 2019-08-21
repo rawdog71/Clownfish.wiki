@@ -13,7 +13,7 @@ Table **cf_template**
 | **name** (unique)   | Name of the template|
 | **content**         | Source of the template|
 | **scriptlanguage**  | Freemarker/Velocity  |
-| **checkoutby**      | Refernce of the user that checked out the template |
+| **checkoutby**      | Reference of the user that checked out the template |
 
 
 
