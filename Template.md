@@ -20,3 +20,21 @@ Steps to define a template:
 7. save the template (Save button)
 8. check it in (Check in button)
 9. commit the changes - new version is generated (Commit button)
+
+Predefined variables
+* css - includes the linked stylesheet (site) into the template
+* js - includes the linked javascript (site) into the template
+
+Freemarker Example
+```javascript
+<style>
+   ${css}
+</style>
+```
+
+Velocity Example
+```javascript
+<script>
+   $js
+</script>
+```
