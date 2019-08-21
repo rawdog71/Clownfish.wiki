@@ -9,3 +9,14 @@ Table **cf_template**
 * content - source of the template
 * scriptlanguage - Freemarker/Velocity
 * checkoutby - refernce of the user that checked out the template
+
+Steps to define a job:
+1. define name of the template
+2. select template language (Freemarker/Velocity)
+3. create the template (New button)
+4. select the created template in the dropdownlist
+5. check it out (Check out button)
+6. write the code
+7. save the template (Save button)
+8. check it in (Check in button)
+9. commit the changes - new version is generated (Commit button)
