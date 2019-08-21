@@ -10,7 +10,7 @@ Table **cf_quartz**
 | active        | is the job activated (1) or deactivated (0) |
 
 Steps to define a job:
-* create a template 
-* create a site
-* create a job 
-* init Clownfish server
+1. create a template 
+2. create a site
+3. create a job 
+4. init Clownfish server
