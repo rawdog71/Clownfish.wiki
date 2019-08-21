@@ -1,4 +1,4 @@
-# Clownfish data modelling
+# Clownfish - datamodel
 
 The datamodel defines how you can render provided data into the template. The basic of both templates engines is a special directive.
 > Freemarker uses the ``${xyz}`` syntax
