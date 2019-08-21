@@ -10,7 +10,7 @@ Table **cf_template**
 * scriptlanguage - Freemarker/Velocity
 * checkoutby - refernce of the user that checked out the template
 
-Steps to define a job:
+Steps to define a template:
 1. define name of the template
 2. select template language (Freemarker/Velocity)
 3. create the template (New button)
