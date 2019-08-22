@@ -17,7 +17,7 @@ Table **cf_template**
 
 
 
-Steps to define a template:
+## Steps to define a template:
 1. define name of the template
 2. select template language (Freemarker/Velocity)
 3. create the template (New button)
@@ -30,7 +30,7 @@ Steps to define a template:
 
 When a template is commited to the system, a version is created in the table **cf_templateversion** (content is compressed)
 
-Predefined variables
+## Predefined variables
 * css - includes the linked stylesheet (site) into the template
 * js - includes the linked javascript (site) into the template
 
@@ -47,3 +47,6 @@ Velocity example for including the linked javascript:
    $js
 </script>
 ```
+
+## Including other templates
+You can include other templates with the ``[[*templatename*]]`` directive. This enables you to define templates that used in several places like headers, naviagtions, footers, etc.
