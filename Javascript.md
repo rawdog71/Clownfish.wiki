@@ -21,3 +21,6 @@ Steps to define a javascript:
 8. commit the changes - new version is generated (Commit button)
 
 When a javascript is commited to the system, a version is created in the table **cf_javascriptversion** (content is compressed)
+
+
+A javascript is linked to a site using the _js_ directive.
