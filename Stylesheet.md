@@ -22,4 +22,4 @@ Steps to define a stylesheet:
 
 When a stylesheet is commited to the system, a version is created in the table **cf_stylesheetversion** (content is compressed)
 
-A stylesheet is linked to a site.
+A stylesheet is linked to a site using the _css_ directive.
