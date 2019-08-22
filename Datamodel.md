@@ -51,4 +51,20 @@ When the _name_ field of _User1_ is **Harry** the template would render
 
 `Name: Harry`
 
-You can also define datalists with content of common classes. Then you are able to iterate over those lists and render the content to the output.
+You can also define datalists with content of common classes. Then you are able to iterate over those lists and render the content to the output. Assuming you have created a [[datalist]] called _Staff_ and you have a [[site]] called _homepage_ you have to select this datalist in the [[siteoverview]]. The following code (Freemarker) shows how to render the list in a [[template]]:
+
+```
+<#if sitecontent.Staff?has_content>
+   <#assign staff = sitecontent.Staff?values>
+   <#list staff?sort_by("name") as member>
+      <div>${member.name}</div>
+   </#list>
+</#if>
+```
+
+The output could be:
+
+```
+   <div>Harry</div>
+   <div>Sally</div>
+```
