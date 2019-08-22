@@ -1,4 +1,4 @@
-# Clownfish - Content 
+# Clownfish - content 
 
 You can create content in the backend of the Clownfish server in the content page.
 Before this you have to define a [[class]] (structure) for which you want to create that content.
