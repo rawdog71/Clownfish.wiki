@@ -61,7 +61,7 @@ Name: Harry
 
 ### Datalists
 
-You can also define datalists with content of common classes. Then you are able to iterate over those lists and render the content to the output. Assuming you have created a [[datalist]] called _Staff_ and you have a [[site]] called _homepage_ you have to select this datalist in the [[siteoverview]]. The following code shows how to render the list in a [[template]]:
+You can also define datalists with content of common classes. Then you are able to iterate over those lists and render the content to the output. Assuming you have created a [[datalist]] called _Staff_ and you have a [site](siteoverview) called _homepage_ you have to select this datalist in the [[siteoverview]]. The following code shows how to render the list in a [[template]]:
 
 ```javascript
 <#if sitecontent.Staff?has_content>
