@@ -1,6 +1,6 @@
 # Clownfish - stylesheet
 
-Cascading Stylesheets (CSS) can be used to define the look of an HTML template.
+Cascading Stylesheets (CSS) can be used to define the look of an HTML site.
 
 Table **cf_stylesheet**
 
@@ -21,3 +21,5 @@ Steps to define a stylesheet:
 8. commit the changes - new version is generated (Commit button)
 
 When a stylesheet is commited to the system, a version is created in the table **cf_stylesheetversion** (content is compressed)
+
+A stylesheet is linked to a site.
