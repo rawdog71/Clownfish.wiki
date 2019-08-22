@@ -43,6 +43,8 @@ The easiest way is a content in the backend. If you have already defined a [[cla
 
 Every content that is stored in the backend is accessed by the `sitecontent` structure.
 
+### Simple content
+
 Assuming you have created a site _User_ and you have connected the content _User1_ to this site. To display the username of the content in the template use following directive:
 
 ``Name: ${sitecontent.User1.name}``
@@ -50,6 +52,8 @@ Assuming you have created a site _User_ and you have connected the content _User
 When the _name_ field of _User1_ is **Harry** the template would render 
 
 `Name: Harry`
+
+### Datalists
 
 You can also define datalists with content of common classes. Then you are able to iterate over those lists and render the content to the output. Assuming you have created a [[datalist]] called _Staff_ and you have a [[site]] called _homepage_ you have to select this datalist in the [[siteoverview]]. The following code (Freemarker) shows how to render the list in a [[template]]:
 
