@@ -78,11 +78,11 @@ The output could be:
 You are able to work with the GET/POST parameters in the datamodel aswell. The structure name is `parameter`. Assuming you have called a site with a GET parameter like `homepage?foo=bar` then you can render this data like this:
 
 ```
-${parameter.foo}
+Foo is ${parameter.foo}
 ```
 
 The output looks like:
 
 ```
-bar
+Foo is bar
 ```
