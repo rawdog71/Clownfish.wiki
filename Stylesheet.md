@@ -1,4 +1,4 @@
-# Clownfish - stylesheets
+# Clownfish - stylesheet
 
 Cascading Stylesheets (CSS) can be used to define the look of an HTML template.
 
