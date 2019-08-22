@@ -6,7 +6,7 @@ Add the fields like this:
 1. Fill the field name 
 2. Select the type of the field
 3. Check the identity flag (only when the class should save unique values for this field)
-4. Check the autoinc flag (only when the field is integer and a new conent entry should automatically increment this value)
+4. Check the autoinc flag (only when the field is an integer and a new content entry should automatically increment this value)
 5. Click the **New** button
 
 Assuming you want to create a similar class like this:
