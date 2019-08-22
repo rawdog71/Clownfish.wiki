@@ -24,7 +24,7 @@ Metainformation of a site is provided by the `metainfo` structure.
 
 Assuming you have a site with the name _homepage_ and the title _Homepage of foo_ you can render the meta info as follows:
 
-```
+```javascript
    <title>${metainfo.title}</title>
    ...
    <div>Name of the site: ${metainfo.name}</div>
@@ -32,7 +32,7 @@ Assuming you have a site with the name _homepage_ and the title _Homepage of foo
 
 The output will be:
 
-```
+```html
    <title>Homepage of foo</title>
    ...
    <div>Name of the site: homepage</div>
@@ -47,17 +47,23 @@ Every content that is stored in the backend is accessed by the `sitecontent` str
 
 Assuming you have created a site _User_ and you have connected the content _User1_ to this site. To display the username of the content in the template use following directive:
 
-``Name: ${sitecontent.User1.name}``
+```javascript
+<#if sitecontent.User1.name?has_content>
+Name: ${sitecontent.User1.name}
+<#/if>
+```
 
 When the _name_ field of _User1_ is **Harry** the template would render 
 
-`Name: Harry`
+```html
+Name: Harry
+```
 
 ### Datalists
 
 You can also define datalists with content of common classes. Then you are able to iterate over those lists and render the content to the output. Assuming you have created a [[datalist]] called _Staff_ and you have a [[site]] called _homepage_ you have to select this datalist in the [[siteoverview]]. The following code shows how to render the list in a [[template]]:
 
-```
+```javascript
 <#if sitecontent.Staff?has_content>
    <#assign staff = sitecontent.Staff?values>
    <#list staff?sort_by("name") as member>
@@ -68,7 +74,7 @@ You can also define datalists with content of common classes. Then you are able 
 
 The output could be:
 
-```
+```html
    <div>Harry</div>
    <div>Sally</div>
 ```
@@ -77,7 +83,7 @@ The output could be:
 
 You are able to work with the GET/POST parameters in the datamodel aswell. The structure name is `parameter`. Assuming you have called a site with a GET parameter like `homepage?foo=bar` then you can render this data like this:
 
-```
+```javascript
 <#if parameter.foo?has_content>
 Foo is ${parameter.foo}
 </#if>
@@ -85,6 +91,6 @@ Foo is ${parameter.foo}
 
 The output looks like:
 
-```
+```html
 Foo is bar
 ```
