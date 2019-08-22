@@ -3,8 +3,8 @@
 Templates are the basic of a site or even for cronjobs. They define the output for several kind of documents. It is up to you what you create (HTML, XML, JSON, Plaintext, PDF, etc.)
 
 Two engines can be used to program the template:
-1. Freemarker
-2. Velocity
+1. [Freemarker](https://freemarker.apache.org/docs/index.html)
+2. [Velocity](http://velocity.apache.org/engine/devel/user-guide.html)
 
 Table **cf_template**
 
