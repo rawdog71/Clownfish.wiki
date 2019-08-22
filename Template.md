@@ -49,4 +49,4 @@ Velocity example for including the linked javascript:
 ```
 
 ## Including other templates
-You can include other templates with the ``[[*templatename*]]`` directive. This enables you to define templates that used in several places like headers, naviagtions, footers, etc.
+You can include other templates with the ``[[*templatename*]]`` directive. This enables you to define templates that are used in several places like headers, navigations, footers, etc.
