@@ -19,3 +19,4 @@ Table **cf_site**
 | **aliaspath**         | not used yet |
 | **gzip**              | Turns on/off gzip compression when send to the client |
 | **title**             | Title of the site, can be used as variable in the template |
+| **job**               | Site is a job only. Calling it via browser will display an error message |
