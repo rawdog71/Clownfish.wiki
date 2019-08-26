@@ -33,7 +33,7 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 | response_locale  | default language locale of the response |
 | sap_support      | default value of the SAP support (on/off) |
 
-You can use these properties in templates with the _property_ directive. Assuming you have defined a property called _admin_email_ with the value _info@clownfish.io_ you can use the following code:
+You can use these properties in templates with the _property_ directive. Assuming you have defined a property called _admin_email_ with the value _info@clownfish.io_, you can use the following code:
 
 ```javascript
 <a href="mailto:${property.admin_email}">Send mail to admin</a>
