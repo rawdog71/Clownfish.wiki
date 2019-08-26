@@ -8,7 +8,7 @@ Table **cf_property**
 | ------------- | -------------|
 | hashkey       | Unique key   |
 | value         | Value of the key |
-| nodelete      | flag that indicates if a property must not be deleted |
+| nodelete      | flag, that indicates, if a property must not be deleted |
 
 Steps to define a property:
 1. On the property page insert unique key name
