@@ -36,11 +36,11 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 You can use these properties in templates with the _property_ directive. Assuming you have defined a property called _admin_email_ with the value _info@clownfish.io_ you can use the following code:
 
 ```javascript
-<a mailto="${property.admin_email}">Send mail to admin</a>
+<a href="mailto:${property.admin_email}">Send mail to admin</a>
 ```
 
 Rendered code
 
 ```javascript
-<a mailto="info@clownfish.io">Send mail to admin</a>
+<a href="mailto:info@clownfish.io">Send mail to admin</a>
 ```
