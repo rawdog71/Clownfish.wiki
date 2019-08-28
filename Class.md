@@ -40,3 +40,4 @@ You can use the following datatypes for fields:
 | **real**           | floatingpoint values |
 | **string**         | string values 255 chars |
 | **text**           | text not HTML interpreted |
+| **markdown**       | text Markdown interpreted |
