@@ -20,4 +20,4 @@ The following extensions are currently available:
 
 To use an extension, it is entered in the table on the properties page. For example, to use the _TablesExtension_, enter `markdown_TablesExtension` with the value `on` as the property.
 
-Further informaitions on extension can be found [here](https://github.com/vsch/flexmark-java/wiki/Extensions).
+Further informations on extension can be found [here](https://github.com/vsch/flexmark-java/wiki/Extensions).
