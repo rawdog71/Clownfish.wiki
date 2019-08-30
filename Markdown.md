@@ -18,6 +18,6 @@ The following extensions are currently available:
 |    TablesExtension        |   markdown_TablesExtension        |
 |    JekyllTagExtension     |   markdown_JekyllTagExtension     |
 
-To use an extension, it is entered in the table on the properties page. For example, to use the _TablesExtension_, enter `markdown_TablesExtension` with the value `on` as the property.
+To use an extension, it is entered in the table on the properties page. For example, to use the _TablesExtension_, enter `markdown_TablesExtension` with the value `on` as the property. To switch off an extension, you can delete the property or set the value to something else than `on`.
 
 Further informations on extension can be found [here](https://github.com/vsch/flexmark-java/wiki/Extensions).
