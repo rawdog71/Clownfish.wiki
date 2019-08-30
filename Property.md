@@ -1,6 +1,6 @@
 # Clownfish - property
 
-Properties are system variables, that are used for the render process or other tasks in the background, like sending of emails or defining the folders for storing the media assets.
+Properties are system variables, that are used for the render process or other tasks in the background, like sending of emails or defining the folders for storing the media assets or even to switch on or features.
 
 Table **cf_property**
 
