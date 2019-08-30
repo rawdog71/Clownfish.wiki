@@ -1,6 +1,6 @@
 # Clownfish - markdown
 
-As a content creator, you can use the Markdown language to create simple HTML elements. Clownfish uses the Flexmark system, which is equipped with extensions. These extensions can be enabled via the properties table.
+As a content creator, you can use the Markdown language to create simple HTML elements. Clownfish uses the [Flexmark](https://github.com/vsch/flexmark-java) system, which is equipped with extensions. These extensions can be enabled via the properties table.
 Flexmark uses the [CommonMark](https://spec.commonmark.org/0.28/) specifiaction.
 
 To specify a content field, that can be edited with markdown language, you have to create a [[class]] with a markdown type field.
