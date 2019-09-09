@@ -32,6 +32,8 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 | response_contenttype | default content type of the response |
 | response_locale  | default language locale of the response |
 | sap_support      | default value of the SAP support (true/false) |
+| root_site        | name of the default root "/" site in the cf_site table |
+| error_site       | name of the default error "/error" site in the cf_site table |
 
 You can use these properties in templates with the _property_ directive. Assuming you have defined a property called _admin_email_ with the value _info@clownfish.io_, you can use the following code:
 
