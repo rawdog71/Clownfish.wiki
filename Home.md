@@ -9,6 +9,13 @@ The CMS is based on an embedded Tomcat Server. The database is based on MySQL.
 
 ### Default settings:
 1. Embedded Tomcat (default port 9000 can be specified as commandline argument --server.port=xxxx)
-2. mySQL settings in application.properties at application path
+
+2. mySQL settings read from application.properties in application path
+
+Alternativly you can start Clownfish with commandline arguments:
+
+--app.datasource.url=jdbc:mysql://localhost:3306/clownfish?zeroDateTimeBehavior=convertToNull&serverTimezone=UTC
+--app.datasource.username=clownfish
+--app.datasource.password=clownfish
 
 GoTo [[Developers Guide]]
