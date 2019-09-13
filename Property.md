@@ -22,6 +22,7 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 | cache_folder     | folder of the asset caches |
 | html_compression | default value for HTML compression (on/off) |
 | html_gzip        | default value for HTML gzip (on/off) |
+| index_folder     | folder of the Lucene index files |
 | mail_password    | SMTP mail password |
 | mail_sendfrom    | SMTP sendfrom |
 | mail_smtp_host   | SMTP mail host |
