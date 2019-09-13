@@ -17,6 +17,7 @@ Metainformation of a site is provided by the `metainfo` structure.
 |---------------|-----------------|
 |   title       | site title      |
 |   name        | site name       |
+|   description | site description |
 |   encoding    | site encoding   |
 |   contenttype | site contenttype |
 |   locale      | site language info |
@@ -94,3 +95,33 @@ The output looks like:
 ```html
 Foo is bar
 ```
+
+## Search results
+
+With the [Lucene] search engine, you are able to fetch search results in a special way. You call the the result page with the URL `http://localhost:9000/search/query` where `query` is the search phrase. Internally the Lucene search engine retrieves a list of sites, where the searched content is used. This list is represented in the datamodel called `searchlist`. The search result page `searchresult` is being rendered and shown.
+
+The `searchlist` is a HashMap of the found sites. You can access the fields via following example code:
+
+```Java
+<#if searchlist?has_content>
+  <#list searchlist?keys as searchitem>
+    <div>
+      ${searchlist[searchitem].id} 
+    </div>
+    <div>
+      ${searchlist[searchitem].name} 
+    </div>
+	<div>
+      ${searchlist[searchitem].title} 
+    </div>
+	<div>
+      ${searchlist[searchitem].description} 
+    </div>
+    <hr>
+  </#list>
+<#else>
+  No result
+</#if>
+```
+
+You can customize the `searchresult` template to fit your needs.
