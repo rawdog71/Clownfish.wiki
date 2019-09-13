@@ -98,7 +98,7 @@ Foo is bar
 
 ## Search results
 
-With the [Lucene] search engine, you are able to fetch search results in a special way. You call the the result page with the URL `http://localhost:9000/search/query` where `query` is the search phrase. Internally the Lucene search engine retrieves a list of sites, where the searched content is used. This list is represented in the datamodel called `searchlist`. The search result page `searchresult` is being rendered and shown.
+With the [[Lucene]] search engine, you are able to fetch search results in a special way. You call the the result page with the URL `http://localhost:9000/search/query` where `query` is the search phrase. Internally the Lucene search engine retrieves a list of sites, where the searched content is used. This list is represented in the datamodel called `searchlist`. The search result page `searchresult` is being rendered and shown.
 
 The `searchlist` is a HashMap of the found sites. You can access the fields via following example code:
 
