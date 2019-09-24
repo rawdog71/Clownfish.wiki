@@ -33,6 +33,7 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 | response_contenttype | default content type of the response |
 | response_locale  | default language locale of the response |
 | sap_support      | default value of the SAP support (true/false) |
+| static_folder    | folder of the generated static sites |
 | root_site        | name of the default root "/" site in the cf_site table |
 | error_site       | name of the default error "/error" site in the cf_site table |
 | search_site      | name of the default search "/search" site in the cf_site table |
