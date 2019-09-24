@@ -35,6 +35,8 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 | sap_support      | default value of the SAP support (true/false) |
 | root_site        | name of the default root "/" site in the cf_site table |
 | error_site       | name of the default error "/error" site in the cf_site table |
+| search_site      | name of the default search "/search" site in the cf_site table |
+| lucene_searchlimit | number of the search results (when not set default is 10) |
 
 You can use these properties in templates with the _property_ directive. Assuming you have defined a property called _admin_email_ with the value _info@clownfish.io_, you can use the following code:
 
