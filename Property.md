@@ -19,25 +19,25 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 
 | property key     | description  |
 | ---------------- | -------------|
-| cache_folder     | folder of the asset caches |
+| folder_cache     | folder of the asset caches |
+| folder_index     | folder of the Lucene index files |
+| folder_media     | folder of the assets |
+| folder_static    | folder of the generated static sites |
 | html_compression | default value for HTML compression (on/off) |
 | html_gzip        | default value for HTML gzip (on/off) |
-| index_folder     | folder of the Lucene index files |
+| lucene_searchlimit | number of the search results (when not set default is 10) |
 | mail_password    | SMTP mail password |
 | mail_sendfrom    | SMTP sendfrom |
 | mail_smtp_host   | SMTP mail host |
 | mail_transport_protocol | SMTP transport protocoll |
 | mail_user        | SMTP user |
-| media_folder     | folder of the assets |
 | response_characterencoding | default character encoding of the response |
 | response_contenttype | default content type of the response |
 | response_locale  | default language locale of the response |
 | sap_support      | default value of the SAP support (true/false) |
-| static_folder    | folder of the generated static sites |
-| root_site        | name of the default root "/" site in the cf_site table |
-| error_site       | name of the default error "/error" site in the cf_site table |
-| search_site      | name of the default search "/search" site in the cf_site table |
-| lucene_searchlimit | number of the search results (when not set default is 10) |
+| site_root        | name of the default root "/" site in the cf_site table |
+| site_error       | name of the default error "/error" site in the cf_site table |
+| site_search      | name of the default search "/search" site in the cf_site table |
 
 You can use these properties in templates with the _property_ directive. Assuming you have defined a property called _admin_email_ with the value _info@clownfish.io_, you can use the following code:
 
