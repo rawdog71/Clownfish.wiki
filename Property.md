@@ -12,7 +12,7 @@ Table **cf_property**
 
 Steps to define a property:
 1. On the property page insert unique key name
-2. Insert the value to this key
+2. Insert the value for this key
 3. Click the **New** button
 
 There are predifined properties in the bootstrap script of the Clownfish database that must not be deleted. They are important for the Clownfish system to run. These properties have the _nodelete_ flag set to true.
