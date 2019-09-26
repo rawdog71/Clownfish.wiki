@@ -17,7 +17,7 @@ Steps to define a job:
 3. create a job 
 4. init Clownfish server
 
-When the Clownfish server starts, it iterates over the **cf_quartz** table and schedules all activated jobs with the defined rule.
+When the Clownfish server starts and the property job_support is set to true, it iterates over the **cf_quartz** table and schedules all activated jobs with the defined rule.
 If a job is triggered the corresponding site is called to run the linked template.
 
 You should set the job flag of the site in the siteoverview. This indicates, that this site can only be called via the cronjob trigger. When you try to call a job flagged site via the browser, you receive an error message. If you don't flag a site as job, you can trigger that job by calling the site in a browser.
