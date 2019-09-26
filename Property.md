@@ -25,6 +25,7 @@ There are predifined properties in the bootstrap script of the Clownfish databas
 | folder_static    | folder of the generated static sites |
 | html_compression | default value for HTML compression (on/off) |
 | html_gzip        | default value for HTML gzip (on/off) |
+| job_support      | default value of the Quartz job support (true/false) |
 | lucene_searchlimit | number of the search results (when not set default is 10) |
 | mail_password    | SMTP mail password |
 | mail_sendfrom    | SMTP sendfrom |
