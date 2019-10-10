@@ -34,14 +34,14 @@ When a template is commited to the system, a version is created in the table **c
 * css - includes the linked stylesheet (site) into the template
 * js - includes the linked javascript (site) into the template
 
-Freemarker example for including the linked stylesheet:
+[Freemarker](https://freemarker.apache.org/docs/index.html) example for including the linked stylesheet:
 ```javascript
 <style>
    ${css}
 </style>
 ```
 
-Velocity example for including the linked javascript:
+[Velocity](http://velocity.apache.org/engine/devel/user-guide.html) example for including the linked javascript:
 ```javascript
 <script>
    $js
