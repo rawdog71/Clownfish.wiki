@@ -23,7 +23,7 @@ You can use external datasources by defining the appropriate access data to your
 * Password - Password of the user
 * Driver class - JDBC driver class
 
-The driver classes suporrted right now:
+The driver classes supported right now:
 * MSSQL: net.sourceforge.jtds.jdbc.Driver
 * Oracle: oracle.jdbc.OracleDriver
 * MySQL: com.mysql.jdbc.Driver
