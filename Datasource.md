@@ -9,6 +9,8 @@ To manually integrate it to your local Maven repository use following bash comma
 
 `mvn install:install-file -Dfile=path/to/your/ojdbc8.jar -DgroupId=com.oracle -DartifactId=ojdbc8 -Dversion=19.3 -Dpackaging=jar`
 
+**IMPORTANT:** check the local Maven repository that the filename is ojdbc8-19.3.jar. The version number **MUST** be included. Otherwise the build will fail.
+
 ## How to specify an external datasource
 
 You can use external datasources by defining the appropriate access data to your database. On the Datasource tab you have to enter following entries:
