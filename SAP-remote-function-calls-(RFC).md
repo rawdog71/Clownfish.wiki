@@ -1,1 +1,0 @@
-SAP remote function calls
