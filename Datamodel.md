@@ -80,6 +80,25 @@ The output could be:
    <div>Sally</div>
 ```
 
+### AssetLibraries
+
+You can group assets in libraries. In this case you are able to iterate over those libraries and render the content to the output. Assuming you have created an [[assetlibrary]] called _HolidayImages_ and you have a [site](siteoverview) called _holiday_ you have to select this assetlibrary in the content section of [[siteoverview]]. The following code shows how to render the list in a [[template]]:
+
+```javascript
+<#if sitecontent.AssetLibrary.HolidayImages?has_content>
+  <#list sitecontent.AssetLibrary.HolidayImages as image>
+    <img src="GetAssetPreview?mediaid=${image.id}&width=200" alt="${image.name}" title="${image.name}" width="200" />
+  </#list>
+</#if>
+```
+
+The output could be:
+
+```html
+   <img src="GetAssetPreview?mediaid=30&width=200" alt="holiday30.jpg" title="holiday30.jpg" width="200" />
+   <img src="GetAssetPreview?mediaid=38&width=200" alt="holiday38.jpg" title="holiday38.jpg" width="200" />
+```
+
 ### GET/POST Parameters
 
 You are able to work with the GET/POST parameters in the datamodel aswell. The structure name is `parameter`. Assuming you have called a site with a GET parameter like `homepage?foo=bar` then you can render this data like this:
