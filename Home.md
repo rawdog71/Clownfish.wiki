@@ -18,4 +18,11 @@ Alternativly you can start Clownfish with commandline arguments:
 --app.datasource.username=clownfish
 --app.datasource.password=clownfish
 
-GoTo [[Developers Guide]]
+## Setting up Clownfish CMS
+
+To get Clownfish CMS up and running you have to follow two steps.
+
+* [[Compile]] the source code provided by the Github repository
+* Download and install a [[MySQL Database]] and populate the initialization data to it
+
+After setting up the core system, you can go to the [[Developers Guide]] for designing your own sites, developing templates and managing data structures.
