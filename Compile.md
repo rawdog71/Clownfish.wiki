@@ -57,3 +57,5 @@ mvn install
 ````
 
 The war file is written to the target folder.
+
+After your build is completed you have to [[Initialize]] some local folders for your Clownfish setup.
