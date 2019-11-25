@@ -40,3 +40,9 @@ To manually integrate it to your local Maven repository use following bash comma
 **IMPORTANT:** check the local Maven repository that the filename is ojdbc8-19.3.jar. The version number **MUST** be included. Otherwise the build will fail. 
 
 ### SAP
+
+Download the specific library from the SAP download site https://support.sap.com/en/product/connectors/jco.html and integrate it to your local Maven repository. Clownfish uses version 3.8.
+
+To manually integrate it to your local Maven repository use following bash command:
+
+`mvn install:install-file -Dfile=path/to/your/SAPJco-3.8.jar -DgroupId=SAPJco -DartifactId=SAPJco -Dversion=3.8 -Dpackaging=jar`
