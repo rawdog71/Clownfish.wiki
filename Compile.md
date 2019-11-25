@@ -25,7 +25,7 @@ git clone https://github.com/rawdog71/Clownfish.git
 
 Move to the Clownfish\clownfish folder. Check that there is a pom.xml file. 
 
-To get the copilation done, there are two more prerequisites to be done. The Maven repository is missing two jar dependencies, that can not be downloaded automatically. These are the Oracle JDBC driver and the SAP Java Connector library. You have to download them manually by yourself and integrate them to your local Maven repository.
+To get the compilation done, there are two more prerequisites to be done. The Maven repository is missing two jar dependencies, that can not be downloaded automatically. These are the Oracle JDBC driver and the SAP Java Connector library. You have to download them manually by yourself and integrate them to your local Maven repository.
 
 ### Oracle
 
@@ -46,3 +46,14 @@ Download the specific library from the SAP download site https://support.sap.com
 To manually integrate it to your local Maven repository use following bash command:
 
 `mvn install:install-file -Dfile=path/to/your/SAPJco-3.8.jar -DgroupId=SAPJco -DartifactId=SAPJco -Dversion=3.8 -Dpackaging=jar`
+
+## Compilation
+
+Check the pom.xml file that the packaging is set to war. If it is set to jar, then it is for debugging in an IDE.
+Execute the following command in the terminal.
+
+````
+mvn install
+````
+
+The war file is written to the target folder.
