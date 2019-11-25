@@ -19,4 +19,4 @@ After creating your local folders you have to change the entries in your sql-boo
 ('folder_icon', 'your_icon_folder', 1),
 ...
 
-The sql-bootstrap.sql file is now ready to get executed in the SQL-Server.
+The sql-bootstrap.sql file is now ready to get executed in the [[MySQL-Database]].
