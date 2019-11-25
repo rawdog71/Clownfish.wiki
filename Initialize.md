@@ -11,6 +11,7 @@ Create folders for:
 
 After creating your local folders you have to change the entries in your sql-bootstrap.sql file. This is in the clownfish folder. Edit the entries in the properties section to your created path names.
 
+````
 ...
 ('folder_cache', 'your_cache_folder', 1),
 ('folder_media', 'your_media_folder', 1),
@@ -18,5 +19,6 @@ After creating your local folders you have to change the entries in your sql-boo
 ('folder_index', 'your_index_folder', 1),
 ('folder_icon', 'your_icon_folder', 1),
 ...
+````
 
 The sql-bootstrap.sql file is now ready to get executed in the [[MySQL-Database]].
