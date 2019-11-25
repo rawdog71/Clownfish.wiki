@@ -10,10 +10,10 @@ Download and install
 * Apache Maven - https://maven.apache.org/download.cgi
 * Local Git - https://git-scm.com/downloads
 
-Make sure that the installation set the PATH variable correctly. You can check this by opening a terminal and type following commands:
+Make sure that the installation sets the PATH variable correctly. You can check this by opening a terminal and type following commands:
 
 ````
-java -version
+javac -version
 mvn -version
 git --version
 ````
@@ -27,7 +27,7 @@ Move to the Clownfish\clownfish folder. Check that there is a pom.xml file.
 
 To get the compilation done, there are two more prerequisites to be done. The Maven repository is missing two jar dependencies, that can not be downloaded automatically. These are the Oracle JDBC driver and the SAP Java Connector library. You have to download them manually by yourself and integrate them to your local Maven repository.
 
-### Oracle
+### Oracle JDBC driver
 
 Download the specific JDBC driver (ojdbc8.jar) from the Oracle site
 https://www.oracle.com/database/technologies/appdev/jdbc-downloads.html and integrate it to your local Maven repository.
@@ -39,7 +39,7 @@ To manually integrate it to your local Maven repository use following bash comma
 
 **IMPORTANT:** check the local Maven repository that the filename is ojdbc8-19.3.jar. The version number **MUST** be included. Otherwise the build will fail. 
 
-### SAP
+### SAP Java Connector
 
 Download the specific library from the SAP download site https://support.sap.com/en/product/connectors/jco.html and integrate it to your local Maven repository. Clownfish uses version 3.8.
 
