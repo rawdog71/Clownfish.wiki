@@ -27,4 +27,22 @@ The driver classes supported right now:
 * MSSQL: net.sourceforge.jtds.jdbc.Driver
 * Oracle: oracle.jdbc.OracleDriver
 * MySQL: com.mysql.jdbc.Driver
-* PostgreSQL: ...
+* PostgreSQL: org.postgresql.Driver
+
+## Using datasources in templates
+
+To use your defined datasources in your templates you have to call Clownfish API methods. There are two methods. One for reading data and the second for executing SQL statements.
+
+The API method for reading: 
+``
+public Map dbread(String catalog, String tablename, String sqlstatement)
+``
+The catalog is the databse catalog name or schema name. The tablename is used for returning mapped data. You can access your data in the template with the tablename. The sqlstatement is usually a SELECT query. 
+
+The API method for executing:
+``
+ public boolean dbexecute(String catalog, String sqlstatement)
+``
+The catalog is the databse catalog name or schema name. The sqlstatement is usually a INSERT, UPDATE or DELETE statement. You will recieve a boolean value of true, when the statement was successful or false when not.
+
+
