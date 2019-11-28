@@ -69,7 +69,9 @@ Notice: You are not limited to select data from one table with each dbread call.
 The next example is for a dbexecute API call. Assuming we have defined an external datasource called `Warehouse` with a table called `products`. We want to insert a product in this table.
 
 ````
-<#assign sql_warehouse_insert_product = "INSERT INTO products (name, price) VALUES ('Clownfish', 12.5)">
+<#assign name = parameter.name>
+<#assign price = parameter.price>
+<#assign sql_warehouse_insert_product = "INSERT INTO products (name, price) VALUES ('" + name + "', " + price + ")">
 <#assign return_ok = databaseBean.dbexecute("warehouse", sql_warehouse_insert_product)>
 <#if return_ok == true>
   <#assign sql_warehouse = "SELECT * from products">
@@ -82,4 +84,4 @@ The next example is for a dbexecute API call. Assuming we have defined an extern
 </#if>
 ````
 
-Line one assigns the INSERT statement to the `sql_warehouse_insert_product` variable. Line two executes the statement and assigns the boolean return value to `return_ok`. The next lines are common to the first example. When `return_ok` is true, you will see the product name.
+Line one and two fetch the parameters name and price from the URL (e.g. http://localhost:9000/warehouse?name=Clownfish&price=15.5). Line three assigns the INSERT statement to the `sql_warehouse_insert_product` variable and injects the parameters into it. Line four executes the statement and assigns the boolean return value to `return_ok`. The next lines are common to the first example. When `return_ok` is true, you will see the list of products.
