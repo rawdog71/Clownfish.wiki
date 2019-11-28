@@ -34,15 +34,32 @@ The driver classes supported right now:
 To use your defined datasources in your templates you have to call Clownfish API methods. There are two methods. One for reading data and the second for executing SQL statements.
 
 The API method for reading: 
+
 ``
 public Map dbread(String catalog, String tablename, String sqlstatement)
 ``
+
 The catalog is the databse catalog name or schema name. The tablename is used for returning mapped data. You can access your data in the template with the tablename. The sqlstatement is usually a SELECT query. 
 
 The API method for executing:
+
 ``
  public boolean dbexecute(String catalog, String sqlstatement)
 ``
+
 The catalog is the databse catalog name or schema name. The sqlstatement is usually a INSERT, UPDATE or DELETE statement. You will recieve a boolean value of true, when the statement was successful or false when not.
 
 
+Here is an example for reading the data from the Clownfish table `cf_site`.
+
+````
+<#assign sql_clownfish = "SELECT * from cf_site">
+<#assign siteList = databaseBean.dbread("clownfish", "clownfishdata", sql_clownfish)>
+<#if siteList?has_content>
+  <#list siteList.db.clownfishdata as site>
+    <div>${site.name}</div>
+  </#list>
+</#if>
+````
+
+The first line assigns the SQL statement to the sql_clownfish variable. The second line calls the Clownfish API method dbread. Notice: All API methods in the SQL domain start with `databaseBean`. The arguments are catalogname ("clownfish"), tablename of the returned Map ("clownfishdata") and the SQL statement (the assigned sql_clownfish variable). The returned map is assigned to the variable `siteList`. The next line checks, if sitelist has content. If so, the next line starts the output with the list. Notice: The datastructure is called with the assigned list variable `siteList` followed by `db` and at last the tablename `clownfishdata`. To simply use an shortcut of the output you can use the alias `site`. The next line shows the rendering of the value. The name of a site is stored in the name field. You can render it with `${site.name}`. 
