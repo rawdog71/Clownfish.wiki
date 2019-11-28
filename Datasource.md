@@ -71,4 +71,13 @@ The next example is for a dbexecute API call. Assuming we have defined an extern
 ````
 <#assign sql_warehouse_insert_product = "INSERT INTO products (name, price) VALUES ('Clownfish', 12.5)">
 <#assign return_ok = databaseBean.dbexecute("warehouse", sql_warehouse_insert_product)>
+${return_ok?c}
+<#assign sql_warehouse = "SELECT * from products">
+<#assign productList = databaseBean.dbread("warehouse", "productdata", sql_warehouse)>
+<#if productList?has_content>
+  <#list productList.db.productdata as product>
+    <div>${product.name}</div>
+  </#list>
+</#if>
 ````
+
