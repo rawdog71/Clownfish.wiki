@@ -31,7 +31,7 @@ bootstrap=1
 app.datasource.driverClassName=com.mysql.jdbc.Driver
 app.datasource.urlroot=jdbc\:mysql\://your_mysql_server\:3306?zeroDateTimeBehavior\=convertToNull&serverTimezone\=UTC
 app.datasource.root=root
-app.datasource.url=your_rootpass_word
+app.datasource.url=your_root_password
 app.datasource.url=jdbc\:mysql\://your_mysql_server\:3306/clownfish?zeroDateTimeBehavior\=convertToNull&serverTimezone\=UTC
 app.datasource.username=clownfish
 app.datasource.password=clownfish
@@ -43,3 +43,12 @@ logging.level.org.apache.catalina=ERROR
 
 For security reasons, you should revoke the GRANT after the first run of the Clownfish CMS. The bootstrap mechanism sets up all data and afterwards it is not necessary any more.
 
+After setting up your database you can start the Clownfish server for the first run:
+
+````
+java -jar clownfish-VERSION-SNAPSHOT.war
+````
+
+The console output should show two BOOTSTRAPPING entries and after finishing the setup you are able to call the website http://yourclownfish-ip:9000
+
+Welcome to Clownfish CMS!
