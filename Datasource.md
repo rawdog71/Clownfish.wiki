@@ -62,4 +62,13 @@ Here is an example for reading the data from the Clownfish table `cf_site`.
 </#if>
 ````
 
-The first line assigns the SQL statement to the sql_clownfish variable. The second line calls the Clownfish API method dbread. Notice: All API methods in the SQL domain start with `databaseBean`. The arguments are catalogname ("clownfish"), tablename of the returned Map ("clownfishdata") and the SQL statement (the assigned sql_clownfish variable). The returned map is assigned to the variable `siteList`. The next line checks, if sitelist has content. If so, the next line starts the output with the list. Notice: The datastructure is called with the assigned list variable `siteList` followed by `db` and at last the tablename `clownfishdata`. To simply use an shortcut of the output you can use the alias `site`. The next line shows the rendering of the value. The name of a site is stored in the name field. You can render it with `${site.name}`. 
+The first line assigns the SQL statement to the sql_clownfish variable. The second line calls the Clownfish API method `dbread`. Notice: All API methods in the SQL domain start with `databaseBean`. The arguments are catalogname ("clownfish"), tablename of the returned Map ("clownfishdata") and the SQL statement (the assigned sql_clownfish variable). The returned map is assigned to the variable `siteList`. The next line checks, if sitelist has content. If so, the next line starts the output with the list. Notice: The datastructure is called with the assigned list variable `siteList` followed by `db` and at last the tablename `clownfishdata`. To simply use an shortcut of the output you can use the alias `site`. The next line shows the rendering of the value. The name of a site is stored in the name field. You can render it with `${site.name}`. 
+
+Notice: You are not limited to select data from one table each dbread. You can also define SQL select statements with JOINS.
+
+The next example is for a dbexecute API call. Assuming we have defined an external datasource called `Warehouse `with a table called `products`. We want to insert a product in this table.
+
+````
+<#assign sql_warehouse_insert_product = "INSERT INTO products (name, price) VALUES ('Clownfish', 12.5)">
+<#assign return_ok = databaseBean.dbexecute("warehouse", sql_warehouse_insert_product)>
+````
