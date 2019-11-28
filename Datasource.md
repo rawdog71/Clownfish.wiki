@@ -27,3 +27,4 @@ The driver classes supported right now:
 * MSSQL: net.sourceforge.jtds.jdbc.Driver
 * Oracle: oracle.jdbc.OracleDriver
 * MySQL: com.mysql.jdbc.Driver
+* PostgreSQL: ...
