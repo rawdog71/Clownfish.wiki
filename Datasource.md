@@ -39,15 +39,15 @@ The API method for reading:
 public Map dbread(String catalog, String tablename, String sqlstatement)
 ``
 
-The catalog is the databse catalog name or schema name. The tablename is used for returning mapped data. You can access your data in the template with the tablename. The sqlstatement is usually a SELECT query. 
+The catalog is the databse catalog name or schema name. The tablename is used for the returned mapped data. You can access your data in the template with the tablename. The sqlstatement is usually a SELECT query. 
 
 The API method for executing:
 
 ``
- public boolean dbexecute(String catalog, String sqlstatement)
+public boolean dbexecute(String catalog, String sqlstatement)
 ``
 
-The catalog is the databse catalog name or schema name. The sqlstatement is usually a INSERT, UPDATE or DELETE statement. You will recieve a boolean value of true, when the statement was successful or false when not.
+The catalog is the databse catalog name or schema name. The sqlstatement is usually an INSERT, UPDATE or DELETE statement. You will recieve a boolean value of true, when the statement was successful or false when not.
 
 
 Here is an example for reading the data from the Clownfish table `cf_site`.
@@ -64,9 +64,9 @@ Here is an example for reading the data from the Clownfish table `cf_site`.
 
 The first line assigns the SQL statement to the sql_clownfish variable. The second line calls the Clownfish API method `dbread`. Notice: All API methods in the SQL domain start with `databaseBean`. The arguments are catalogname ("clownfish"), tablename of the returned Map ("clownfishdata") and the SQL statement (the assigned sql_clownfish variable). The returned map is assigned to the variable `siteList`. The next line checks, if sitelist has content. If so, the next line starts the output with the list. Notice: The datastructure is called with the assigned list variable `siteList` followed by `db` and at last the tablename `clownfishdata`. To simply use an shortcut of the output you can use the alias `site`. The next line shows the rendering of the value. The name of a site is stored in the name field. You can render it with `${site.name}`. 
 
-Notice: You are not limited to select data from one table each dbread. You can also define SQL select statements with JOINS.
+Notice: You are not limited to select data from one table with each dbread call. You can also define SQL SELECT statements with JOINS.
 
-The next example is for a dbexecute API call. Assuming we have defined an external datasource called `Warehouse `with a table called `products`. We want to insert a product in this table.
+The next example is for a dbexecute API call. Assuming we have defined an external datasource called `Warehouse` with a table called `products`. We want to insert a product in this table.
 
 ````
 <#assign sql_warehouse_insert_product = "INSERT INTO products (name, price) VALUES ('Clownfish', 12.5)">
@@ -82,4 +82,4 @@ The next example is for a dbexecute API call. Assuming we have defined an extern
 </#if>
 ````
 
-Line one assigns the INSERT statement to the sql_warehouse_insert_product variable. Line two executes the statement and assigns the boolean return value to return_ok. The next lines are common to the first example. When return_ok is true, you will see the product name.
+Line one assigns the INSERT statement to the `sql_warehouse_insert_product` variable. Line two executes the statement and assigns the boolean return value to `return_ok`. The next lines are common to the first example. When `return_ok` is true, you will see the product name.
