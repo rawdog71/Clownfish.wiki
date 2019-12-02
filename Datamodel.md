@@ -40,7 +40,7 @@ The output will be:
 ```
 
 ## Content in backend 
-The easiest way is a content in the backend. If you have already defined a [[class]] structure in the backend, then you can add [[content]] of that class type in the backend aswell. To fetch the content data you have to link this content to a site in the [[siteoverview]]. 
+The easiest way is a content in the backend. If you have already defined a [[class]] structure in the backend, then you can add [[content]] of that class type in the backend aswell. To retrieve the content data you have to link this content to a site in the [[siteoverview]]. 
 
 Every content that is stored in the backend is accessed by the `sitecontent` structure.
 
