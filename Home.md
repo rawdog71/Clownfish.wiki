@@ -1,6 +1,7 @@
 # Clownfish Content Management System
 
 The CMS is based on an embedded Tomcat Server. The database is based on MySQL.
+Connection to SAP via SAPJCo is possible to call SAP remote function calls.
 
 ### Requirements:
 1. JAVA 1.8+
