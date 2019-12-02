@@ -1,11 +1,11 @@
 # Clownfish - datamodel
 
-The datamodel defines how you can render provided data into the template. The basic of both templates engines is a special directive.
+The datamodel defines how you can render provided data into templates. The basic of both template engines is a special directive.
 > Freemarker uses the ``${xyz}`` syntax
 
 > Velocity uses the ``$xyz`` syntax
 
-Where xyz is the internal variable that is going to be rendered into the output. Clownfish fetches content in several ways. 
+Where xyz is the internal variable that is going to be rendered into the output. Clownfish retrieves content in several ways. 
 
 **Note**: _The provided examples use the Freemarker language._
 
