@@ -52,6 +52,13 @@ To manually integrate it to your local Maven repository use following bash comma
 ## Compilation
 
 Check the pom.xml file that the packaging is set to war. If it is set to jar, then it is for debugging in an IDE.
+
+````
+<groupId>io.clownfish</groupId>
+<artifactId>clownfish</artifactId>
+<packaging>war</packaging>
+````
+
 Execute the following command in the terminal.
 
 ````
