@@ -17,6 +17,8 @@ javac -version
 mvn -version
 git --version
 ````
+Each command must response with the version number.
+
 Clone the recent repository with the following command to your local file system:
 
 ````
@@ -29,7 +31,7 @@ To get the compilation done, there are two more prerequisites to be done. The Ma
 
 ### Oracle JDBC driver
 
-Download the specific JDBC driver (ojdbc8.jar) from the Oracle site
+Download the specific JDBC driver (ojdbc8.jar) from the Oracle site (you have to register an account at Oracle)
 https://www.oracle.com/database/technologies/appdev/jdbc-downloads.html and integrate it to your local Maven repository.
 Clownfish uses version 19.3 with JDK8 support JDBC driver.
 
@@ -41,7 +43,7 @@ To manually integrate it to your local Maven repository use following bash comma
 
 ### SAP Java Connector
 
-Download the specific library from the SAP download site https://support.sap.com/en/product/connectors/jco.html and integrate it to your local Maven repository. Clownfish uses version 3.8.
+Download the specific library from the SAP download site https://support.sap.com/en/product/connectors/jco.html and integrate it to your local Maven repository (you have to be a registered SAP developer). Clownfish uses version 3.8.
 
 To manually integrate it to your local Maven repository use following bash command:
 
