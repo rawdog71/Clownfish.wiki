@@ -15,7 +15,7 @@ In the installation folder of Clownfish you need a sapconnection.props file wher
     SAPLANGUAGE=de
     SAPDESTINATION=DST1
 
-You should customize these settings to your need.
+You should customize these settings to your needs.
 
 ## Using SAP RFC in templates
 
