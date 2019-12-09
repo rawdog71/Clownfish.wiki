@@ -5,4 +5,4 @@ Clownfish uses the Lucene search engine to index your backend content. When you 
 Content used on a site will be found later, if you search for it. The result set of a search will consist of a sitelist. The datamodel is called `searchlist` and is a HashMap of sites. You can look on the [[datamodel]] site how to access the informations of the searchlist.
 
 Lucene stores the index files on your Clownfish server. You have to set the index folder in the [[property]] section.
-The key is named `index_folder` and the value should be a folder where Clownfish has write access.
+The key is named `folder_index` and the value should be a folder where Clownfish has write access.
