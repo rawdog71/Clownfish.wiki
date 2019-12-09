@@ -34,5 +34,6 @@ Create the site `jobtest` in the siteoverview with the template `jobtest`. In th
 
 On the job section create a new job called `jobtest`. Put `0 * * ? * * *` to the job value field. Set the active flag to true and select the `jobtest` site in the dropdown list. After creating this job with the `New` button, the job will be triggered at every minute.
 
-Look at your Clownfish console. You will see the output at every minute.
+Look at your Clownfish console. You will see the output every minute.
 
+You can build the timer settings easily with the timer dialog. If you are finished with the settings, use the `Transfer to job` button to set the new job value. Don't forget to press the `Edit` button to save the new settings. This will trigger the new timer settings.
