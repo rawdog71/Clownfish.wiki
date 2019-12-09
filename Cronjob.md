@@ -32,7 +32,7 @@ Now it is: ${.now}
 
 Create the site `jobtest` in the siteoverview with the template `jobtest`. In the Misc section you can check the Job flag. If you like to call the site in your browser, then don't check the flag.
 
-On the job section creatre a new job called `jobtest`. Put `0 * * ? * * *` to the job value field. Set the active flag and select the `jobtest` site. After creating this job with the `New` button, the job will be triggered at every minute.
+On the job section create a new job called `jobtest`. Put `0 * * ? * * *` to the job value field. Set the active flag to true and select the `jobtest` site in the dropdown list. After creating this job with the `New` button, the job will be triggered at every minute.
 
 Look at your Clownfish console. You will see the output at every minute.
 
