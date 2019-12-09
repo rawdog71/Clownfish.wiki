@@ -21,3 +21,18 @@ When the Clownfish server starts and the property job_support is set to true, it
 If a job is triggered the corresponding site is called to run the linked template.
 
 You should set the job flag of the site in the siteoverview. This indicates, that this site can only be called via the cronjob trigger. When you try to call a job flagged site via the browser, you receive an error message. If you don't flag a site as job, you can trigger that job by calling the site in a browser.
+
+## Example job
+
+Following code in a template `jobtest` will print out the actual date and time.
+
+````
+Now it is: ${.now}
+````
+
+Create the site `jobtest` in the siteoverview with the template `jobtest`. In the Misc section you can check the Job flag. If you like to call the site in your browser, then don't check the flag.
+
+On the job section creatre a new job called `jobtest`. Put `0 * * ? * * *` to the job value field. Set the active flag and select the `jobtest` site. After creating this job with the `New` button, the job will be triggered at every minute.
+
+Look at your Clownfish console. You will see the output at every minute.
+
