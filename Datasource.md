@@ -39,7 +39,7 @@ The API method for reading:
 public Map dbread(String catalog, String tablename, String sqlstatement)
 ``
 
-The catalog is the databse catalog name or schema name. The tablename is used for the returned mapped data. You can access your data in the template with the tablename. The sqlstatement is usually a SELECT query. 
+The catalog is the database catalog name or schema name. The tablename is used for the returned mapped data. You can access your data in the template with the tablename. The sqlstatement is usually a SELECT query. 
 
 The API method for executing:
 
@@ -47,7 +47,7 @@ The API method for executing:
 public boolean dbexecute(String catalog, String sqlstatement)
 ``
 
-The catalog is the databse catalog name or schema name. The sqlstatement is usually an INSERT, UPDATE or DELETE statement. You will recieve a boolean value of true, when the statement was successful or false when not.
+The catalog is the database catalog name or schema name. The sqlstatement is usually an INSERT, UPDATE or DELETE statement. You will recieve a boolean value of true, when the statement was successful or false when not.
 
 
 Here is an example for reading the data from the Clownfish table `cf_site`.
