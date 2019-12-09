@@ -41,9 +41,9 @@ The rfcFunction is the RFC function name. You can access your data in the templa
 Here is an example for receiving the data from the SAP RFC BAPI_SFLIGHT_GETLIST.
 
 ````
-<table id="expresstable" class="table table-striped table-hover">
 <#assign bapi_sflight_getlist = sapBean.executeAsync("BAPI_SFLIGHT_GETLIST", parameter)>
 <#if (bapi_sflight_getlist.sap.BAPI_SFLIGHT_GETLIST.table.FLIGHTLIST?has_content)>
+<table id="expresstable" class="table table-striped table-hover">
    <thead class="thead-dark">
      <tr>
     	<th scope="col">CARRIER ID</th>
@@ -57,7 +57,7 @@ Here is an example for receiving the data from the SAP RFC BAPI_SFLIGHT_GETLIST.
      </tr>
    </thead>
    <tbody id="expressbody">
-<#list bapi_sflight_getlist.sap.BAPI_SFLIGHT_GETLIST.table.FLIGHTLIST as tab>
+   <#list bapi_sflight_getlist.sap.BAPI_SFLIGHT_GETLIST.table.FLIGHTLIST as tab>
      <tr>
     	<th scope="row">${tab.CARRID}</th>
     	<td>${tab.CONNID}</td>
@@ -68,8 +68,9 @@ Here is an example for receiving the data from the SAP RFC BAPI_SFLIGHT_GETLIST.
         <td>${tab.SEATSMAX}</td>
         <td>${tab.SEATSOCC}</td>
     </tr>
-</#list>
+   </#list>
    </tbody>
-</#if>
 </table>
+</#if>
 ````
+
