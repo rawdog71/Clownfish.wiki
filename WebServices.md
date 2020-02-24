@@ -22,3 +22,9 @@ You can combine search filters. If you want to select employees with name Doe an
 http://your-clownfish:9000/GetContent?class=Employees&search$name$doe$phone$123
 
 The previous both examples assume that you want to find the exact search pattern. You can also search with special conditions. 
+
+You can use the following conditions:
+* :eq: equals - must match exactly (default condition, when not explicitly set)
+* :co: contains - 
+* :sw: starts with - 
+* :ew: ends with -
