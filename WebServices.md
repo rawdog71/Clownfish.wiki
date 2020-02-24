@@ -21,10 +21,16 @@ You can combine search filters. If you want to select employees with name Doe an
 
 http://your-clownfish:9000/GetContent?class=Employees&search$name$doe$phone$123
 
-The previous both examples assume that you want to find the exact search pattern. You can also search with special conditions. 
+The previous both examples assume that you want to find the exact search patterns and both conditions must be true. You are also able to search with special conditions. 
 
 You can use the following conditions:
 * :eq: equals - must match exactly (default condition, when not explicitly set)
 * :co: contains - 
 * :sw: starts with - 
 * :ew: ends with -
+
+The following service call will find every employee which name contains the pattern "doe" and phone number ends with 890:
+
+http://your-clownfish:9000/GetContent?class=Employees&search$name$:co:doe$phone$:ew:123
+
+Note: **Both conditions must match the search result.**
