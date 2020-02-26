@@ -34,3 +34,9 @@ The following service call will find every employee which name contains the patt
 http://your-clownfish:9000/GetContent?class=Employees&search$name$:co:doe$phone$:ew:123
 
 Note: **Both conditions must match the search result.**
+
+If you have defined datalists and you only want to select the content from a special list, then you have to call the service with the datalist parameter.
+
+Assuming you have a datalist called ITEmployees then the following call will find all employees with name beginning with 'A':
+
+http://your-clownfish:9000/GetContent?class=Employees&datalist=ITEmployees&search$name$:sw:a
