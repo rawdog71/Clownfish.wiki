@@ -24,6 +24,8 @@ FLUSH PRIVILEGES;
 \q
 service mysql restart
 ````
+## Populate the database
+
 On the Clownfish server you have to edit the application.properties file. Edit the app.datasource.urlroot, app.datasource.url and the app.datasource.url entries.
 
 ````
