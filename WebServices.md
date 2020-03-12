@@ -31,7 +31,7 @@ You can use the following conditions:
 
 The following service call will find every employee which name contains the pattern "doe" and phone number ends with 890:
 
-http://your-clownfish:9000/GetContent?class=Employees&search$name$:co:doe$phone$:ew:123
+http://your-clownfish:9000/GetContent?class=Employees&search$name$:co:doe$phone$:ew:890
 
 Note: **Both conditions must match the search result.**
 
