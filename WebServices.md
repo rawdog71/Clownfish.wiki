@@ -40,3 +40,10 @@ If you have defined datalists and you only want to select the content from a spe
 Assuming you have a datalist called ITEmployees then the following call will find all employees with name beginning with 'A':
 
 http://your-clownfish:9000/GetContent?class=Employees&datalist=ITEmployees&search$name$:sw:a
+
+Filtering with associated keywords is also possible. Assuming you have content associated with keywords, you can set a filter with the keywords parameter.
+Following call will find all employees that are associated with the keywords IT and Support:
+
+http://your-clownfish:9000/GetContent?class=Employees&keywords$IT$Support
+
+All keywords must be associated with the content to get returned by the call.
