@@ -54,7 +54,7 @@ Retrieves content from the Content table as JSON data.
 Parameters:
 * contentid - the id of the content
 
-This service retrieves the complete data of a content as JSON. The JSON structure consists of the Content head information and the content class information. The substructure keyvals stores the key/value pairs of the content itself. And if keywords are associated with the content, the keyword substructure is the list of them.
+This service retrieves the complete data of a content as JSON. The JSON structure consists of the content head information and the content class information. The substructure keyvals stores the key/value pairs of the content itself. And if keywords are associated with the content, the keyword substructure is the list of them.
 
 ## GetAsset
 
@@ -103,3 +103,14 @@ Parameters:
 
 If the asset is an image itself, then the image is rendered to the browser. If it is an other document type, then an icon is rendered to the browser.
 
+## GetSearchHistory
+
+This service retrieves a list of search expressions, that have been searched in the past.
+
+Parameters:
+* expression - the algorithm searches for the expressions beginning with this parameter
+* maxentry - the maximum list size (default is 25)
+
+The following call will give you a list of all search expressions starting with 's' with a list limit of 100:
+
+http://your-clownfish:9000/GetSearchHistory?expression=s&maxentry=100
