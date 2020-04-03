@@ -63,4 +63,15 @@ Assuming you have an asset with the mediaid 30 that is an image you call the ser
 
 http://your-clownfish:9000/GetAsset?mediaid=30
 
-The image will be displayed in the browser. 
+The image will be displayed in the browser.
+
+If you want to download this asset with the download dialog, you have to use the parameter dl set to 1.
+
+http://your-clownfish:9000/GetAsset?mediaid=30&dl=1
+
+Assuming you want to display an image with a different size, you have to set the parameter width or height. If you leave one of this parameters empty then the image is scaled proportionally.
+
+http://your-clownfish:9000/GetAsset?mediaid=30&width=500
+
+As side effect the scaled image will be stored in the cache folder of the Clownfish server. The next time this image is retrieved, it will be read from the cache folder instead of being scaled again. This improves performance.
+
