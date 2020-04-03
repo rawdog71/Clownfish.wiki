@@ -48,6 +48,14 @@ http://your-clownfish:9000/GetContent?class=Employees&keywords$IT$Support
 
 All keywords must be associated with the content to get returned by the call.
 
+## GetContentData
+
+Retrieves content from the Content table as JSON data.
+Parameters:
+* contentid - the id of the content
+
+This service retrieves the complete data of a content as JSON. The JSON structure consists of the Content head information and the content class information. The substructure keyvals stores the key/value pairs of the content itself. And if keywords are associated with the content, the keyword substructure is the list of them.
+
 ## GetAsset
 
 Retrieves the rawdata of an asset. It is usually used to display images in webpages or for downloading documents.
@@ -80,8 +88,8 @@ As side effect the scaled image will be stored in the cache folder of the Clownf
 Retrieves the metadata as JSON of an asset.
 
 Parameters:
-* file - name of the asset you want to retrieve metadata
-* mediaid - id of the asset you want to retrieve metadata
+* file - name of the asset you want to retrieve the metadata
+* mediaid - id of the asset you want to retrieve the metadata
 
 If keywords are associated with the asset, they are also retrived as a list.
 
@@ -90,8 +98,8 @@ If keywords are associated with the asset, they are also retrived as a list.
 Retrieves a preview image of an asset.
 
 Parameters:
-* file - name of the asset you want to retrieve metadata
-* mediaid - id of the asset you want to retrieve metadata
+* file - name of the asset you want to retrieve the preview image
+* mediaid - id of the asset you want to retrieve the preview image
 
 If the asset is an image itself, then the image is rendered to the browser. If it is an other document type, then an icon is rendered to the browser.
 
