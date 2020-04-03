@@ -47,3 +47,20 @@ Following call will find all employees that are associated with the keywords IT 
 http://your-clownfish:9000/GetContent?class=Employees&keywords$IT$Support
 
 All keywords must be associated with the content to get returned by the call.
+
+## GetAsset
+
+Retrieves the rawdata of an asset. It is usually used to display images in webpages or for downloading documents.
+
+Parameters:
+* file - name of the asset you want to retrieve
+* mediaid - id of the asset you want to retrieve
+* dl - download flag (1 = file is for downloading / 0 = file is for display in browser = default)
+* width - images will be scaled to this width
+* height - images will be scaled to this height
+
+Assuming you have an asset with the mediaid 30 that is an image you call the service as:
+
+http://your-clownfish:9000/GetAsset?mediaid=30
+
+The image will be displayed in the browser. 
