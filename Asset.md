@@ -1,3 +1,5 @@
 # Clownfish - asset
 
-Clownfish can manage your assets in the backend. 
+Assets in Clownfish are documents. The documents currently supported are GIF, JPG, PNG, SVG (image formats), MOV, MP4 (movie formats), PDF, DOCX, PPTX, XLSX (document formats). More formats will be supported in future.
+
+Assets can be used in the frontend for page design like images or as download lists.
