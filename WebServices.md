@@ -75,3 +75,23 @@ http://your-clownfish:9000/GetAsset?mediaid=30&width=500
 
 As side effect the scaled image will be stored in the cache folder of the Clownfish server. The next time this image is retrieved, it will be read from the cache folder instead of being scaled again. This improves performance.
 
+## GetAssetData
+
+Retrieves the metadata as JSON of an asset.
+
+Parameters:
+* file - name of the asset you want to retrieve metadata
+* mediaid - id of the asset you want to retrieve metadata
+
+If keywords are associated with the asset, they are also retrived as a list.
+
+## GetAssetPreview
+
+Retrieves a preview image of an asset.
+
+Parameters:
+* file - name of the asset you want to retrieve metadata
+* mediaid - id of the asset you want to retrieve metadata
+
+If the asset is an image itself, then the image is rendered to the browser. If it is an other document type, then an icon is rendered to the browser.
+
