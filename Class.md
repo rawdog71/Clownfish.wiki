@@ -41,3 +41,4 @@ You can use the following datatypes for fields:
 | **string**         | string values 255 chars |
 | **text**           | text not HTML interpreted |
 | **markdown**       | text Markdown interpreted |
+| **classref**       | reference to another class |
