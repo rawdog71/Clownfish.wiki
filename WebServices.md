@@ -83,6 +83,26 @@ http://your-clownfish:9000/GetAsset?mediaid=30&width=500
 
 As side effect the scaled image will be stored in the cache folder of the Clownfish server. The next time this image is retrieved, it will be read from the cache folder instead of being scaled again. This improves performance.
 
+## GetFilteredAssets
+
+This service retrieves assets in asset libraries with optional keyword filtering. The output is a JSON list.
+
+Parameters:
+* assetlibrary - name of the asset library which stores your assets
+* keywords - optional keyword list separated with $
+
+Assuming you have an asset library with the name HolidayPictures then you can call this service as
+ 
+http://your-clownfish:9000/GetFilteredAssets?assetlibrary=HolidayPictures
+
+All your assets in this library will be listed in the JSON output.
+
+Assuming you also have associated assets with keywords like Mexico, Spain, Germany then you can filter the output with the following call:
+
+http://your-clownfish:9000/GetFilteredAssets?assetlibrary=HolidayPictures&keywords$Mexico$Germany
+
+The output list will show you all assets associated with Mexico **or** Germany.
+
 ## GetAssetData
 
 Retrieves the metadata as JSON of an asset.
