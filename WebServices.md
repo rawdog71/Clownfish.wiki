@@ -1,6 +1,10 @@
 # Clownfish - webservices
 
-Clownfish comes with several webservices
+Clownfish comes with several webservices. For calling a web service you have to create an API key in the backend. You can create an key for each web service. The API key indicates, that the call of a service was authenticated by a developer. The call of a web service looks like this:
+
+http://your-clownfish:9000/WebServiceName?apikey=YOURAPIKEY&otherparameter=otherparametervalue
+
+**Notice:** If your apikey has plus signs, replace them with %2b
 
 ## GetContent
 
