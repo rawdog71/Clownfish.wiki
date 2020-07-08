@@ -42,3 +42,4 @@ You can use the following datatypes for fields:
 | **text**           | text not HTML interpreted |
 | **markdown**       | text Markdown interpreted |
 | **classref**       | reference to another class |
+| **assetref**       | reference to an assetlibrary |
