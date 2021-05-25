@@ -13,7 +13,7 @@ public Map callServiceMap(String webserviceurl, int cachetime_in_seconds)
 The API method for the call with result List of Map (the JSON result starts with a '['): 
 
 ``
-public Map callServiceList(String webserviceurl, int cachetime_in_seconds)
+public List callServiceList(String webserviceurl, int cachetime_in_seconds)
 ``
 
 
