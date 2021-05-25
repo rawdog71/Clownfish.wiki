@@ -24,3 +24,5 @@ When a javascript is commited to the system, a version is created in the table *
 
 
 A javascript is linked to a site using the _js_ directive.
+
+It is also possible to call a Javascript directly with *.js where * is the name of the javascript. This makes it possible to include several javascripts from the backend in other templates.
