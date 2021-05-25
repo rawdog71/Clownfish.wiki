@@ -23,3 +23,5 @@ Steps to define a stylesheet:
 When a stylesheet is commited to the system, a version is created in the table **cf_stylesheetversion** (content is compressed)
 
 A stylesheet is linked to a site using the _css_ directive.
+
+It is also possible to call a Stylesheet directly with *.css where * is the name of the stylesheet. This makes it possible to include several styleshets from the backend in other templates.
