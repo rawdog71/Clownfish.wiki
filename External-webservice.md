@@ -1,6 +1,6 @@
 ## Using external webservices in templates
 
-To use your external webservices in your templates you have to call a special Clownfish API method. This is useful for getting JSON data into a template and rendering it directly ino the page.
+To use external webservices in your templates you have to call a special Clownfish API method. This is useful for getting JSON data into a template and rendering it directly ino the page.
 
 Depending on the JSON result you have two possibilities to call the service.
 
