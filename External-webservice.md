@@ -18,7 +18,7 @@ public List callServiceList(String webserviceurl, int cachetime_in_seconds)
 
 
 The webserviceurl is the external webservice that deliveres a JSON. The cachetime_in_seconds parameter specifies the time in seconds which the data will be stored in a cache before a new call to the external webservice is made. This is useful if you do not want the external web service to be called too often in a given period of time. The very first call of the service fetches the data and stores it in a cache with the timestamp now + cachetime_in_seconds. The next call of the service first checks the timestamp. Is the call time smaller than the timestamp the data is fetched from the cache. Otherwise the external webservice is called and new data will be stored in the cache.
-The result of the call is a Map. It can be easily rendered to the output.  
+The result of the call is a Map or a List. It can be easily rendered to the output.  
 
 
 Here is an example for receiving the data from the FreeToGame API https://www.freetogame.com/api/games?platform=pc. The result for this webservice call is a List of Map.
