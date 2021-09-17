@@ -4,7 +4,7 @@ The CMS is based on an embedded Tomcat Server. The database is based on MySQL.
 Connection to SAP via SAPJCo is possible to call SAP remote function calls.
 
 ### Requirements:
-1. JAVA 1.8+
+1. JAVA 11 +
 2. mySQL 5.5+
 3. libsapjco3.so (Linux) in /usr/lib or libsapjco.dll (Windows) in Windows/system32
 
