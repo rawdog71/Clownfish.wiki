@@ -6,7 +6,7 @@ You can compile the Clownfish Content Management Server by cloning the source co
 
 Download and install
 
-* JDK 8 - https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+* JDK 11 - https://www.oracle.com/java/technologies/downloads/#java11
 * Apache Maven - https://maven.apache.org/download.cgi
 * Local Git - https://git-scm.com/downloads
 
