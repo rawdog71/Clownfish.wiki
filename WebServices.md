@@ -107,6 +107,8 @@ http://your-clownfish:9000/GetFilteredAssets?assetlibrary=HolidayPictures&keywor
 
 The output list will show you all assets associated with Mexico **or** Germany.
 
+When leaving the assetlibrary parameter blank and only setting the keywords parameters, then all assets with the associated keywords are shown.
+
 ## GetAssetData
 
 Retrieves the metadata as JSON of an asset.
