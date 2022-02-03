@@ -4,7 +4,7 @@ Clownfish comes with several webservices. For calling a web service you have to 
 
 http://your-clownfish:9000/WebServiceName?apikey=YOURAPIKEY&otherparameter=otherparametervalue
 
-**Notice:** If your apikey has plus signs, replace them with %2b
+**Notice:** The apikey must be URLencoded. So if your apikey has plus signs, replace them with %2b
 
 ## GetContent
 
